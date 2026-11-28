@@ -32,6 +32,8 @@ jobs:
           ruby-version: "3.2"
           bundler-cache: true
       # Add or replace database setup steps here
+      - name: Check Ruby version
+        run: ruby -v
       - name: Set up database
         run: bin/rails db:prepare
       # Add or replace test runners here
