@@ -32,6 +32,8 @@ gem 'bootsnap', '>= 1.4.4', require: false
 # Use mysql as the database for Active Record
 gem 'mysql2', '~> 0.5'
 
+gem "net-smtp"
+
 group :development, :test do
   # Call 'byebug' anywhere in the code to stop execution and get a debugger console
   # gem 'sqlite3', '~> 1.4'
